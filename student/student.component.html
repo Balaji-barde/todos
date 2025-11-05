@@ -1,0 +1,31 @@
+<h3>Student Info</h3>
+<!-- here we want to crate a table -->
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>sr No</th>
+            <th>full Name</th>
+            <th> email</th>
+            <th>contact</th>
+            <th>isActive</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let std of stdArr; let i=index">
+            <td>{{i+1}}</td>
+            <td>{{std.fname}}{{std.lname}} </td>
+            <td>{{std.email}}</td>
+            <td>{{std.contact}}</td>
+            <td>{{ std.isActive ? "yes" : "no" }}</td>
+            <td class="text-center">
+                <button class="btn btn-primary">Edit</button>
+            </td>
+            <td class="text-center">
+                <button class="btn btn-danger">Remove</button>
+
+            </td>
+        </tr>
+    </tbody>
+</table>

@@ -1,0 +1,53 @@
+<!-- <h2>skill card</h2>
+<div class="row">
+<div class="col-md-4 mb-4" *ngFor="let post of postArr">
+        <div class=" h-100">
+            <div class="card-header">
+                <h3 class="mb-3">title</h3>
+                {{post.title}}
+            </div>
+            <div class="card-body">
+                <p class="mb-3">{{ post.content }}</p>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <button class="btn btn-sm btn-outline-info">Edit</button>
+                <button class="btn btn-sm btn-outline-info">Remove</button>
+            </div>
+
+        </div>
+
+
+
+    </div>
+</div> -->
+
+<!--  -->
+
+
+<h2 class="text-center text-primary mb-5">My Skill Cards</h2>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let post of postArr">
+      <div class="card h-100 shadow-sm border-0 hover-card">
+        <div class="card-header bg-primary text-white">
+          <h5 class="mb-0 text-capitalize">{{ post.title }}</h5>
+        </div>
+        <div class="card-body">
+          <p class="card-text text-muted" style="font-size: 0.9rem;">
+            {{ post.content | slice:0:160 }}... 
+            <!-- here slice is pipe means in that we can store 0 to 160 words like splice -->
+          </p>
+        </div>
+        <div class="card-footer bg-light d-flex justify-content-between">
+          <button class="btn btn-sm btn-outline-primary">
+            <i class="fa fa-edit"></i> Edit
+          </button>
+          <button class="btn btn-sm btn-outline-danger">
+            <i class="fa fa-trash"></i> Remove
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
